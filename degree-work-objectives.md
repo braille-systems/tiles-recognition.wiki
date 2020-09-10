@@ -17,11 +17,17 @@
 - кроме Плиток Брайля попробовать создать аналогичный Pipeline для брайлевского кубика
 - подать заявку на грант для студентов и аспирантов Политеха, проводимый до начала 2021 года. Можно получить от 50 000 р до 800 000 р.
 ## Что есть к текущему моменту
-Написан [pipeline на OpenCV Python](https://github.com/braille-systems/tiles-recognition/tree/cv-python) (в целом эвристический), который по фотографии плиток пытается составить слово.
+Мы с [Лёшей](https://github.com/alekseiklopov) написали [pipeline на OpenCV Python](https://github.com/braille-systems/tiles-recognition/tree/cv-python) (в целом эвристический), который по фотографии плиток пытается составить слово.
 
 Распознавание уже работает неплохо.
 
 <img src="https://user-images.githubusercontent.com/23435506/92745844-604ec480-f38b-11ea-9e66-dfb423393842.png" width=500 /> <img src="https://user-images.githubusercontent.com/23435506/92746381-e8cd6500-f38b-11ea-8f7a-a36c4177cb0f.png" width=500 />
 
-Кроме того, Андрей и другие студенты писали алгоритмы машинного обучения и аугментатор для увеличения объёма тестовой выборки.
+Кроме того, [Андрей](https://github.com/winter-yuki) и другие студенты писали [альтернативный вариант](https://github.com/braille-systems/tiles-recognition/tree/rcnn): алгоритм со свёрточной нейронной сетью + аугментатор для увеличения объёма тестовой выборки. Здесь пока результаты не очень точные.
+
+<img src="https://user-images.githubusercontent.com/23435506/92747767-35657000-f38d-11ea-96cc-6fb2e2a201e5.jpg" width=250 /> <img src="https://user-images.githubusercontent.com/23435506/92747777-36969d00-f38d-11ea-9009-be3ce284d282.jpg" width=250 />
+
+<img src="https://user-images.githubusercontent.com/23435506/92747796-3ac2ba80-f38d-11ea-97e3-50b1542c162c.jpg" width=250 /> <img src="https://user-images.githubusercontent.com/23435506/92747805-3bf3e780-f38d-11ea-8898-7a6c5853c619.jpg" width=250 />
+
+
 
